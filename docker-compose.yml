@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  web:
+    image: callejasgutierrez/cv-callejas-gutierrez-imagen:v1
+    container_name: mi_web
+    ports:
+      - "8585:80"   
+    restart: always
